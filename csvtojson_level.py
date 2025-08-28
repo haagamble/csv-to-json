@@ -1,9 +1,10 @@
+# Convert Tajik vocabulary CSV to separate JSON files for each level.
 import csv
 import json
 import os
 from collections import defaultdict
 
-def convert_vocab_to_json(csv_file_path, output_directory="levels"):
+def convert_vocab_to_json_by_level(csv_file_path, output_directory="levels"):
     """
     Convert Tajik vocabulary CSV to separate JSON files for each level.
     """
@@ -63,8 +64,7 @@ def convert_vocab_to_json(csv_file_path, output_directory="levels"):
     except Exception as e:
         print(f"Error processing file: {e}")
 
-
 # Example usage:
 if __name__ == "__main__":
     # Provide the path to your CSV file here
-    convert_vocab_to_json("first_1000_for_json.csv")
+    convert_vocab_to_json_by_level("first_1000_for_json.csv")
